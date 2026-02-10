@@ -1,0 +1,343 @@
+,sentence,preds,preds_asPairs,Gold_category
+0,yum !,"['food quality', 'taste', 'menu', 'service']","['FOOD#FOOD QUALITY', 'FOOD#TASTE', 'RESTAURANT#MENU', 'RESTAURANT#SERVICE']",food#quality
+1,"but once done , it  s not too much dough , not too much cheese , not too much sauce .","['portion', 'menu']","['FOOD#PORTION', 'RESTAURANT#MENU']",food#quality
+2,yum !,"['food quality', 'taste', 'menu', 'service']","['FOOD#FOOD QUALITY', 'FOOD#TASTE', 'RESTAURANT#MENU', 'RESTAURANT#SERVICE']",food#quality
+3,do n  t leave the restaurant without it .,['service'],['RESTAURANT#SERVICE'],food#quality
+4,no comparison,['general'],['FOOD#GENERAL'],restaurant#general
+5,snotty attitude,['service'],['RESTAURANT#SERVICE'],service#general
+6,– we were treated very rudely here one time for breakfast .,"['service', 'staff']","['RESTAURANT#SERVICE', 'RESTAURANT#STAFF']",service#general
+7,we never had to wait more than 5 minutes .,"['service', 'staff']","['RESTAURANT#SERVICE', 'RESTAURANT#STAFF']",service#general
+8,they are not greasy or anything .,"['taste', 'food quality']","['FOOD#TASTE', 'FOOD#FOOD QUALITY']",food#quality
+9,overrated,"['price', 'quality']","['RESTAURANT#PRICE', 'RESTAURANT#QUALITY']",restaurant#general
+10,i will not go back .,['location'],['RESTAURANT#LOCATION'],restaurant#general
+11,i will never return again .,['general'],['FOOD#GENERAL'],restaurant#general
+12,it was absolutely amazing .,"['ambiance', 'price', 'quality', 'atmosphere']","['RESTAURANT#AMBIANCE', 'RESTAURANT#PRICE', 'RESTAURANT#QUALITY', 'RESTAURANT#ATMOSPHERE']",restaurant#general
+13,amazing .,"['price', 'quality']","['RESTAURANT#PRICE', 'RESTAURANT#QUALITY']",restaurant#general
+14,i can not wait to go back again this coming weekend !,"['service', 'staff']","['RESTAURANT#SERVICE', 'RESTAURANT#STAFF']",restaurant#general
+15,mmm . . . good !,"['food quality', 'taste', 'ambiance', 'portion']","['FOOD#FOOD QUALITY', 'FOOD#TASTE', 'RESTAURANT#AMBIANCE', 'FOOD#PORTION']",restaurant#general
+16,we  re going back . : d,['location'],['RESTAURANT#LOCATION'],restaurant#general
+17,very disappointing,"['service', 'taste']","['RESTAURANT#SERVICE', 'FOOD#TASTE']",restaurant#general
+18,– i took my parents here for their anniversary - very very disappointed ! ! !,['general'],['FOOD#GENERAL'],restaurant#general
+19,nothing really came across as outstanding .,"['service', 'taste']","['RESTAURANT#SERVICE', 'FOOD#TASTE']",food#quality
+20,very disappointed .,['quality'],['RESTAURANT#QUALITY'],restaurant#general
+21,we were then charged for their most expensive sake ( $ 20 + per serving ) when we in fact drank a sake of less than half that price .,"['portion', 'price', 'quality', 'menu']","['FOOD#PORTION', 'RESTAURANT#PRICE', 'RESTAURANT#QUALITY', 'RESTAURANT#MENU']",service#general
+22,you are bound to have a very charming time .,"['taste', 'atmosphere', 'location', 'ambiance', 'menu', 'portion']","['FOOD#TASTE', 'RESTAURANT#ATMOSPHERE', 'RESTAURANT#LOCATION', 'RESTAURANT#AMBIANCE', 'RESTAURANT#MENU', 'FOOD#PORTION']",restaurant#general
+23,not recommanded ! ! !,['general'],['FOOD#GENERAL'],restaurant#general
+24,it is not worth going at all and spend your money there ! ! !,['price'],['RESTAURANT#PRICE'],restaurant#general
+25,– pretty cheap for sit down mexican and downtown .,"['taste', 'atmosphere', 'price']","['FOOD#TASTE', 'RESTAURANT#ATMOSPHERE', 'RESTAURANT#PRICE']",restaurant#prices
+26,if you  re in the area you should n  t be disappointed .,['general'],['FOOD#GENERAL'],restaurant#general
+27,ok . . . . – maybe i went in on someone  s bad day . . . .,"['service', 'taste']","['RESTAURANT#SERVICE', 'FOOD#TASTE']",restaurant#general
+28,"took forever to get our order taken , water refills were too much to ask for and the only time she was fast was when we asked for our bill when we could get her attention .","['price', 'service']","['RESTAURANT#PRICE', 'RESTAURANT#SERVICE']",service#general
+29,i do n  t know if i  ll be back . . . .,['location'],['RESTAURANT#LOCATION'],restaurant#general
+30,"everything you want and more , very fresh .","['taste', 'food quality', 'menu', 'price']","['FOOD#TASTE', 'FOOD#FOOD QUALITY', 'RESTAURANT#MENU', 'RESTAURANT#PRICE']",food#quality
+31,"its worth the wait , especially since they  ll give you a call when the table is ready .","['service', 'staff']","['RESTAURANT#SERVICE', 'RESTAURANT#STAFF']",restaurant#general
+32,i went there with some friends one night to play bingo and watch the sox game and it was a blast !,"['ambiance', 'meal', 'taste', 'atmosphere', 'menu']","['RESTAURANT#AMBIANCE', 'RESTAURANT#MEAL', 'FOOD#TASTE', 'RESTAURANT#ATMOSPHERE', 'RESTAURANT#MENU']",restaurant#general
+33,been there lots since and its always a good time .,"['ambiance', 'meal', 'taste', 'atmosphere']","['RESTAURANT#AMBIANCE', 'RESTAURANT#MEAL', 'FOOD#TASTE', 'RESTAURANT#ATMOSPHERE']",restaurant#general
+34,i found a new home on second avenue ! ! ! ! ! ! ! ! ! ! ! !,"['location', 'menu']","['RESTAURANT#LOCATION', 'RESTAURANT#MENU']",restaurant#general
+35,just go there and see for yourself .,['general'],['FOOD#GENERAL'],restaurant#general
+36,"you need to watch your game , they will have it on for you .","['menu', 'price', 'service', 'taste']","['RESTAURANT#MENU', 'RESTAURANT#PRICE', 'RESTAURANT#SERVICE', 'FOOD#TASTE']",service#general
+37,kudos to these guys .,['service'],['RESTAURANT#SERVICE'],restaurant#general
+38,i found a new home and just moved with a long lease .,['menu'],['RESTAURANT#MENU'],restaurant#general
+39,you are likely to be disappointed .,"['price', 'quality', 'portion']","['RESTAURANT#PRICE', 'RESTAURANT#QUALITY', 'FOOD#PORTION']",restaurant#general
+40,"it was romantic - and even nice even with my sister , reminded me of italy , and had artwork and music that kept up the feeling of being in a mediterrean villa .","['ambiance', 'taste']","['RESTAURANT#AMBIANCE', 'FOOD#TASTE']",ambience#general
+41,i recommend it for a night when you want to splurge ! ( it was a bit expensive ),"['price', 'quality']","['RESTAURANT#PRICE', 'RESTAURANT#QUALITY']",restaurant#general
+42,"the best thing is , the prices are also quite reasonable .","['price', 'portion', 'menu', 'quality']","['RESTAURANT#PRICE', 'FOOD#PORTION', 'RESTAURANT#MENU', 'RESTAURANT#QUALITY']",restaurant#prices
+43,hidden little jem,"['price', 'taste', 'portion']","['RESTAURANT#PRICE', 'FOOD#TASTE', 'FOOD#PORTION']",restaurant#general
+44,– tucked away over by the beverly center .,['general'],['FOOD#GENERAL'],location#general
+45,"you routinely see indian families and friends dining there , which is always a good sign .","['taste', 'price']","['FOOD#TASTE', 'RESTAURANT#PRICE']",restaurant#miscellaneous
+46,"normally , places ask how hot you want it , but they did n  t .","['portion', 'spice level', 'taste', 'service']","['FOOD#PORTION', 'FOOD#SPICE LEVEL', 'FOOD#TASTE', 'RESTAURANT#SERVICE']",service#general
+47,and they packaged everything nicely so it did n  t spill .,['general'],['FOOD#GENERAL'],service#general
+48,awesome find,"['price', 'quality', 'menu', 'service']","['RESTAURANT#PRICE', 'RESTAURANT#QUALITY', 'RESTAURANT#MENU', 'RESTAURANT#SERVICE']",restaurant#general
+49,you can order to go if you have to get back to the office too !,['general'],['FOOD#GENERAL'],service#general
+50,"what a tastly , flaky treat !","['taste', 'ambiance', 'food quality', 'menu', 'portion', 'service']","['FOOD#TASTE', 'RESTAURANT#AMBIANCE', 'FOOD#FOOD QUALITY', 'RESTAURANT#MENU', 'FOOD#PORTION', 'RESTAURANT#SERVICE']",food#quality
+51,there have been several occasions when we  ve just not gotten some side dishes we  ve ordered .,"['menu', 'service', 'taste']","['RESTAURANT#MENU', 'RESTAURANT#SERVICE', 'FOOD#TASTE']",service#general
+52,we waited over 30 minutes for our drinks and over 1 1 / 2 hours for our food .,['service'],['RESTAURANT#SERVICE'],service#general
+53,"however , one sunday afternoon my husband and i did go ( although with my loud protests ) and were pleasantly surprised .","['noise', 'service', 'taste']","['RESTAURANT#NOISE', 'RESTAURANT#SERVICE', 'FOOD#TASTE']",restaurant#general
+54,it was like dining at a completely different restaurant .,"['location', 'menu', 'taste']","['RESTAURANT#LOCATION', 'RESTAURANT#MENU', 'FOOD#TASTE']",restaurant#general
+55,nice job !,['service'],['RESTAURANT#SERVICE'],restaurant#general
+56,this is sad for what once was one of the best places you could ever eat .,"['location', 'menu', 'quality', 'service']","['RESTAURANT#LOCATION', 'RESTAURANT#MENU', 'RESTAURANT#QUALITY', 'RESTAURANT#SERVICE']",restaurant#general
+57,"untill this happens , my advice is to stay away .","['service', 'taste']","['RESTAURANT#SERVICE', 'FOOD#TASTE']",restaurant#general
+58,old reliable,['taste'],['FOOD#TASTE'],restaurant#general
+59,i liked it .,['general'],['FOOD#GENERAL'],restaurant#general
+60,"it was so much though that i could barely finish but i did , since it was delicious .","['taste', 'ambiance']","['FOOD#TASTE', 'RESTAURANT#AMBIANCE']",food#style_options
+61,wow ! ! ! ! ! ! ! !,['general'],['FOOD#GENERAL'],restaurant#general
+62,– it cant get any better ! ! ! ! !,"['ambiance', 'meal', 'taste']","['RESTAURANT#AMBIANCE', 'RESTAURANT#MEAL', 'FOOD#TASTE']",restaurant#general
+63,absolutely fabulous ! ! !,"['menu', 'price', 'quality', 'service', 'view']","['RESTAURANT#MENU', 'RESTAURANT#PRICE', 'RESTAURANT#QUALITY', 'RESTAURANT#SERVICE', 'RESTAURANT#VIEW']",restaurant#general
+64,two thumbs up !,"['price', 'quality']","['RESTAURANT#PRICE', 'RESTAURANT#QUALITY']",food#quality
+65,this is right up there with places in tokyo as far as the freshness is concerned .,"['atmosphere', 'location', 'portion', 'price', 'menu', 'quality', 'service']","['RESTAURANT#ATMOSPHERE', 'RESTAURANT#LOCATION', 'FOOD#PORTION', 'RESTAURANT#PRICE', 'RESTAURANT#MENU', 'RESTAURANT#QUALITY', 'RESTAURANT#SERVICE']",food#quality
+66,splendid,"['menu', 'quality']","['RESTAURANT#MENU', 'RESTAURANT#QUALITY']",restaurant#general
+67,perfect on a cold day .,"['menu', 'portion']","['RESTAURANT#MENU', 'FOOD#PORTION']",food#quality
+68,$ 6 with tip .,['general'],['FOOD#GENERAL'],restaurant#prices
+69,perfection .,"['menu', 'service']","['RESTAURANT#MENU', 'RESTAURANT#SERVICE']",restaurant#general
+70,"on weekends , you might have to wait for couple hours .","['service', 'staff']","['RESTAURANT#SERVICE', 'RESTAURANT#STAFF']",service#general
+71,"however , they do take your cellphone numbers so that you can go hang out somewhere else till they call you up on your cellphone .","['service', 'staff']","['RESTAURANT#SERVICE', 'RESTAURANT#STAFF']",service#general
+72,"that  s a huge compliment , especially in the fickled restaurant business , . . . enough already !","['portion', 'menu', 'price', 'taste']","['FOOD#PORTION', 'RESTAURANT#MENU', 'RESTAURANT#PRICE', 'FOOD#TASTE']",restaurant#general
+73,"i guarantee you wo n  t be disappointed , there  s also valet parking .","['amenities', 'service']","['RESTAURANT#AMENITIES', 'RESTAURANT#SERVICE']",restaurant#general
+74,addicting !,['general'],['FOOD#GENERAL'],restaurant#general
+75,i went there with a friend from out of town . . . and we were both very impressed !,"['menu', 'taste']","['RESTAURANT#MENU', 'FOOD#TASTE']",restaurant#general
+76,the price was right too .,"['atmosphere', 'location', 'portion', 'price']","['RESTAURANT#ATMOSPHERE', 'RESTAURANT#LOCATION', 'FOOD#PORTION', 'RESTAURANT#PRICE']",restaurant#prices
+77,i  d go back there in a heartbeat .,"['location', 'service', 'taste', 'price']","['RESTAURANT#LOCATION', 'RESTAURANT#SERVICE', 'FOOD#TASTE', 'RESTAURANT#PRICE']",restaurant#general
+78,once seated it took about 30 minutes to finally get the meal .,['taste'],['FOOD#TASTE'],service#general
+79,the prior reviews said kid friendly . . . give me a break with two young children that is light years .,"['staff', 'location', 'portion']","['RESTAURANT#STAFF', 'RESTAURANT#LOCATION', 'FOOD#PORTION']",restaurant#miscellaneous
+80,it was decent but nothing exceptional .,"['menu', 'service', 'taste']","['RESTAURANT#MENU', 'RESTAURANT#SERVICE', 'FOOD#TASTE']",food#quality
+81,the place is the next best thing to my moms cooking .,"['location', 'menu', 'taste']","['RESTAURANT#LOCATION', 'RESTAURANT#MENU', 'FOOD#TASTE']",food#quality
+82,way over - rated ! ! ! !,['general'],['FOOD#GENERAL'],restaurant#general
+83,10 !,['general'],['FOOD#GENERAL'],restaurant#general
+84,cut to the chase - this is amazing !,"['location', 'price', 'quality', 'menu', 'service', 'view']","['RESTAURANT#LOCATION', 'RESTAURANT#PRICE', 'RESTAURANT#QUALITY', 'RESTAURANT#MENU', 'RESTAURANT#SERVICE', 'RESTAURANT#VIEW']",restaurant#general
+85,it  s unpretentious and underground .,"['taste', 'atmosphere', 'price']","['FOOD#TASTE', 'RESTAURANT#ATMOSPHERE', 'RESTAURANT#PRICE']",ambience#general
+86,"it  s fresh , welcoming , delicious , and relaxing .","['food quality', 'taste']","['FOOD#FOOD QUALITY', 'FOOD#TASTE']",food#quality
+87,i went here on a recommendation and will surely return time and time again .,['general'],['FOOD#GENERAL'],restaurant#general
+88,what a find !,"['menu', 'price', 'service', 'quality']","['RESTAURANT#MENU', 'RESTAURANT#PRICE', 'RESTAURANT#SERVICE', 'RESTAURANT#QUALITY']",restaurant#general
+89,well worth it,['general'],['FOOD#GENERAL'],restaurant#general
+90,good for late night dining ( last minute planning ) without reservations .,"['price', 'location', 'menu', 'portion', 'taste']","['RESTAURANT#PRICE', 'RESTAURANT#LOCATION', 'RESTAURANT#MENU', 'FOOD#PORTION', 'FOOD#TASTE']",restaurant#miscellaneous
+91,love it every time,"['menu', 'taste']","['RESTAURANT#MENU', 'FOOD#TASTE']",restaurant#general
+92,never had one single problem there .,"['menu', 'taste']","['RESTAURANT#MENU', 'FOOD#TASTE']",restaurant#general
+93,– this was great dining experience .,"['ambiance', 'meal', 'taste']","['RESTAURANT#AMBIANCE', 'RESTAURANT#MEAL', 'FOOD#TASTE']",restaurant#general
+94,"if you  re going to see danny gans or just staying at the mirage , do n  t miss this one .","['service', 'taste']","['RESTAURANT#SERVICE', 'FOOD#TASTE']",restaurant#general
+95,completely over rated !,['taste'],['FOOD#TASTE'],restaurant#general
+96,"even then , the order was not correct and we were still waiting for a couple items .","['service', 'staff']","['RESTAURANT#SERVICE', 'RESTAURANT#STAFF']",service#general
+97,"when the bill came , he only took the discount off the food and not the drinks .","['price', 'taste', 'portion']","['RESTAURANT#PRICE', 'FOOD#TASTE', 'FOOD#PORTION']",service#general
+98,it was clear he didn ’ t really care .,['portion'],['FOOD#PORTION'],service#general
+99,– save yourself the waste of time & do not visit .,['general'],['FOOD#GENERAL'],restaurant#general
+100,after sitting there with my empty glass for over 20 minutes i left .,"['menu', 'portion', 'price', 'taste']","['RESTAURANT#MENU', 'FOOD#PORTION', 'RESTAURANT#PRICE', 'FOOD#TASTE']",service#general
+101,i never heard back from anyone more than a month ago .,['portion'],['FOOD#PORTION'],restaurant#miscellaneous
+102,as of writing this i just tried their give away a link again & it still does n  t work .,['general'],['FOOD#GENERAL'],restaurant#miscellaneous
+103,always a winner .,['portion'],['FOOD#PORTION'],restaurant#general
+104,she does n  t make you feel welcome and treats you like an annoyance .,['general'],['FOOD#GENERAL'],service#general
+105,"but she is very friendly with certain people , making it even more annoying .","['menu', 'service', 'staff', 'taste']","['RESTAURANT#MENU', 'RESTAURANT#SERVICE', 'RESTAURANT#STAFF', 'FOOD#TASTE']",service#general
+106,they have been featured on the food network and they deserve it .,"['amenities', 'taste']","['RESTAURANT#AMENITIES', 'FOOD#TASTE']",restaurant#miscellaneous
+107,does n  t get any better than that .,"['service', 'taste']","['RESTAURANT#SERVICE', 'FOOD#TASTE']",restaurant#general
+108,you can easily hear him though so it was a pleasant sound and not overbearing .,"['noise', 'quality', 'ambiance', 'meal']","['RESTAURANT#NOISE', 'RESTAURANT#QUALITY', 'RESTAURANT#AMBIANCE', 'RESTAURANT#MEAL']",ambience#general
+109,not too fine thought that you feel uncomfortable and have to dress up .,['taste'],['FOOD#TASTE'],ambience#general
+110,"first off , the food came fast and all together : ) i like that . . . i hate the pretentiousness of things coming in one after the other .","['location', 'menu', 'service', 'taste']","['RESTAURANT#LOCATION', 'RESTAURANT#MENU', 'RESTAURANT#SERVICE', 'FOOD#TASTE']",service#general
+111,yummy .,"['taste', 'food quality', 'menu', 'service', 'ambiance', 'portion']","['FOOD#TASTE', 'FOOD#FOOD QUALITY', 'RESTAURANT#MENU', 'RESTAURANT#SERVICE', 'RESTAURANT#AMBIANCE', 'FOOD#PORTION']",food#quality
+112,not chewy at all .,['general'],['FOOD#GENERAL'],food#quality
+113,melt in your mouth .,['general'],['FOOD#GENERAL'],food#quality
+114,"it is sad there is not many people who frequent eating at places like these that look pricey because they are at the hotel . . . but they are definitely one you dont want to miss , esp if your in downtown san jose .","['location', 'taste']","['RESTAURANT#LOCATION', 'FOOD#TASTE']",restaurant#general
+115,we easily spent more than $ 40 per person ( not including alcohol ) and were still hungry .,['portion'],['FOOD#PORTION'],restaurant#prices
+116,we put out name down and although there were open tables we were told that it  d be a 30 minute wait .,"['service', 'staff', 'menu', 'price', 'taste']","['RESTAURANT#SERVICE', 'RESTAURANT#STAFF', 'RESTAURANT#MENU', 'RESTAURANT#PRICE', 'FOOD#TASTE']",service#general
+117,"we went back to the restaurant and low and behold , we were seated at one of the tables that was available 30 minutes ago ! !","['price', 'menu', 'quality', 'service', 'atmosphere']","['RESTAURANT#PRICE', 'RESTAURANT#MENU', 'RESTAURANT#QUALITY', 'RESTAURANT#SERVICE', 'RESTAURANT#ATMOSPHERE']",service#general
+118,none that i can think of .,['general'],['FOOD#GENERAL'],restaurant#general
+119,"we put in our order and although we ordered 4 appetizers , the food did n  t arrive until 45 minutes later . . . with our main course .","['taste', 'menu']","['FOOD#TASTE', 'RESTAURANT#MENU']",service#general
+120,um so now what are appetizers for ? ? ?,['general'],['FOOD#GENERAL'],service#general
+121,oh i forgot to mention that they do n  t have bread service .,['general'],['FOOD#GENERAL'],service#general
+122,"my wife also ordered a teapot of hot water ( she had a sore throat ) and i guess that since it was only water , it was n  t a priority for them to actually bring it .","['portion', 'spice level', 'price', 'quality', 'staff']","['FOOD#PORTION', 'FOOD#SPICE LEVEL', 'RESTAURANT#PRICE', 'RESTAURANT#QUALITY', 'RESTAURANT#STAFF']",service#general
+123,its great if you spent the day there and did n  t want to drive to eat .,"['ambiance', 'taste']","['RESTAURANT#AMBIANCE', 'FOOD#TASTE']",location#general
+124,"parking is reasonably good , they have their own lot and you can park in the park nearby .","['location', 'menu', 'taste']","['RESTAURANT#LOCATION', 'RESTAURANT#MENU', 'FOOD#TASTE']",restaurant#miscellaneous
+125,always good .,['price'],['RESTAURANT#PRICE'],restaurant#general
+126,6pm on a sat before a broadway play and we were quickly seated and served .,['staff'],['RESTAURANT#STAFF'],service#general
+127,"as part of a small party of four , our food was dropped off without comment ;",['portion'],['FOOD#PORTION'],service#general
+128,any further needs we may have had could not have been met since no one stopped by the table .,"['menu', 'price', 'taste', 'portion']","['RESTAURANT#MENU', 'RESTAURANT#PRICE', 'FOOD#TASTE', 'FOOD#PORTION']",service#general
+129,"when we finally were able to flag someone down , it was someone entirely different from the person who had dropped off the food , who was also not the same person who had taken our order .","['taste', 'location', 'menu', 'portion']","['FOOD#TASTE', 'RESTAURANT#LOCATION', 'RESTAURANT#MENU', 'FOOD#PORTION']",service#general
+130,"she promised to speak to the waitress who had flown off in a rage , but we could hardly take her promise seriously , seeing as she had n  t bothered to get the waitresses name .","['service', 'staff']","['RESTAURANT#SERVICE', 'RESTAURANT#STAFF']",service#general
+131,"in short , schooner or later could n  t have cared less about our being at their establishment .",['portion'],['FOOD#PORTION'],service#general
+132,and they give good quantity for the price .,"['menu', 'portion', 'taste']","['RESTAURANT#MENU', 'FOOD#PORTION', 'FOOD#TASTE']",food#style_options
+133,this is the case at this gem .,['general'],['FOOD#GENERAL'],restaurant#general
+134,you ca n  t go wrong here .,"['location', 'portion', 'service', 'taste']","['RESTAURANT#LOCATION', 'FOOD#PORTION', 'RESTAURANT#SERVICE', 'FOOD#TASTE']",restaurant#general
+135,"seriously , you ca n  t go wrong , if it is unpretentious local fun you seek .","['location', 'atmosphere', 'taste']","['RESTAURANT#LOCATION', 'RESTAURANT#ATMOSPHERE', 'FOOD#TASTE']",ambience#general
+136,my mouth felt very dry afterwards and i had that signature ? msg ? taste lingering in my throat after i left the restaurant .,"['taste', 'portion', 'price']","['FOOD#TASTE', 'FOOD#PORTION', 'RESTAURANT#PRICE']",food#quality
+137,they came in their own nifty take out box and with some homemade frosting ; very light and not - too - sweet .,"['portion', 'menu', 'taste']","['FOOD#PORTION', 'RESTAURANT#MENU', 'FOOD#TASTE']",food#quality
+138,"the dinner only took us about an hour and the prices were alright for the strip , almost $ 50 / pp after tax and tip ( about average ) .","['taste', 'portion']","['FOOD#TASTE', 'FOOD#PORTION']",restaurant#prices
+139,just remember to dress a little urban - chic so you don ? t look too far out of place .,"['location', 'taste']","['RESTAURANT#LOCATION', 'FOOD#TASTE']",restaurant#miscellaneous
+140,very good !,"['price', 'quality']","['RESTAURANT#PRICE', 'RESTAURANT#QUALITY']",restaurant#general
+141,overpriced,"['price', 'taste']","['RESTAURANT#PRICE', 'FOOD#TASTE']",restaurant#prices
+142,waited 35 minutes for a table for 8 which was ok for such a big crowd .,"['service', 'taste']","['RESTAURANT#SERVICE', 'FOOD#TASTE']",service#general
+143,not sure if i would go back .,['location'],['RESTAURANT#LOCATION'],restaurant#general
+144,"in fact , many want to return a second time during their visit .","['location', 'menu', 'portion', 'quality']","['RESTAURANT#LOCATION', 'RESTAURANT#MENU', 'FOOD#PORTION', 'RESTAURANT#QUALITY']",restaurant#general
+145,"they are n  t the most talkative , but everytime i  ve been there they have been very busy , which probably accounts for the lack of conversation .",['general'],['FOOD#GENERAL'],service#general
+146,it  s just the right size for the menu .,"['atmosphere', 'location', 'portion', 'price']","['RESTAURANT#ATMOSPHERE', 'RESTAURANT#LOCATION', 'FOOD#PORTION', 'RESTAURANT#PRICE']",restaurant#miscellaneous
+147,excellent,"['menu', 'taste']","['RESTAURANT#MENU', 'FOOD#TASTE']",restaurant#general
+148,you never feel icky and stuffed after you eat there .,['general'],['FOOD#GENERAL'],food#quality
+149,worth the wait,"['service', 'staff']","['RESTAURANT#SERVICE', 'RESTAURANT#STAFF']",restaurant#general
+150,"– had to wait thirty minutes to get in the door on a tuesday morning , but it was so worth it .","['service', 'staff', 'ambiance', 'taste']","['RESTAURANT#SERVICE', 'RESTAURANT#STAFF', 'RESTAURANT#AMBIANCE', 'FOOD#TASTE']",restaurant#miscellaneous
+151,"go with some friends , wait the half hour or so with a cup of joe , and enjoy more than your average breakfast .","['service', 'staff', 'atmosphere', 'taste']","['RESTAURANT#SERVICE', 'RESTAURANT#STAFF', 'RESTAURANT#ATMOSPHERE', 'FOOD#TASTE']",restaurant#general
+152,donot go !,['general'],['FOOD#GENERAL'],restaurant#general
+153,delicious,"['food quality', 'taste']","['FOOD#FOOD QUALITY', 'FOOD#TASTE']",food#quality
+154,we waited for an hour to be seated .,['service'],['RESTAURANT#SERVICE'],service#general
+155,it was worth the wait .,"['service', 'staff']","['RESTAURANT#SERVICE', 'RESTAURANT#STAFF']",restaurant#general
+156,plan on waiting 30 - 70 minutes .,"['service', 'staff']","['RESTAURANT#SERVICE', 'RESTAURANT#STAFF']",service#general
+157,will definitely be back .,['general'],['FOOD#GENERAL'],restaurant#general
+158,delicious . . . !,"['taste', 'food quality', 'menu', 'service', 'ambiance', 'meal']","['FOOD#TASTE', 'FOOD#FOOD QUALITY', 'RESTAURANT#MENU', 'RESTAURANT#SERVICE', 'RESTAURANT#AMBIANCE', 'RESTAURANT#MEAL']",food#quality
+159,delectable,"['taste', 'service', 'ambiance', 'food quality', 'meal', 'menu']","['FOOD#TASTE', 'RESTAURANT#SERVICE', 'RESTAURANT#AMBIANCE', 'FOOD#FOOD QUALITY', 'RESTAURANT#MEAL', 'RESTAURANT#MENU']",food#quality
+160,"once you  re inside , the real experience begins .","['service', 'taste', 'price']","['RESTAURANT#SERVICE', 'FOOD#TASTE', 'RESTAURANT#PRICE']",restaurant#general
+161,i probably would n  t go back though  cuz i do n  t know if it  s worth it .,['location'],['RESTAURANT#LOCATION'],restaurant#general
+162,maybe i  ll go back once more many years from now when i  ve forgotten i went there already .,"['location', 'menu', 'portion', 'price', 'taste']","['RESTAURANT#LOCATION', 'RESTAURANT#MENU', 'FOOD#PORTION', 'RESTAURANT#PRICE', 'FOOD#TASTE']",restaurant#general
+163,– not bad .,"['service', 'taste']","['RESTAURANT#SERVICE', 'FOOD#TASTE']",restaurant#general
+164,although the service could be improved considering the money you put in .,['service'],['RESTAURANT#SERVICE'],restaurant#prices
+165,our drinks kept coming but our server came by a couple times .,"['service', 'staff', 'portion', 'taste']","['RESTAURANT#SERVICE', 'RESTAURANT#STAFF', 'FOOD#PORTION', 'FOOD#TASTE']",service#general
+166,"should check - up on us more frequently , do n  t you think ?",['price'],['RESTAURANT#PRICE'],service#general
+167,the most pleasant surprise was the check that did not exceed my expectations as it always happens in most of the places .,"['taste', 'price', 'location', 'menu']","['FOOD#TASTE', 'RESTAURANT#PRICE', 'RESTAURANT#LOCATION', 'RESTAURANT#MENU']",restaurant#prices
+168,i felt ackward and next time went to the casino bathroom .,['service'],['RESTAURANT#SERVICE'],restaurant#miscellaneous
+169,insultingly overpriced,"['price', 'quality', 'service']","['RESTAURANT#PRICE', 'RESTAURANT#QUALITY', 'RESTAURANT#SERVICE']",restaurant#prices
+170,two rascally kids were seated near us for the first part of our dinner . . . they were replaced by a delightful preteen who pretended to gag every time seafood was mentioned at her table .,"['location', 'ambiance', 'portion', 'taste', 'atmosphere', 'price', 'staff']","['RESTAURANT#LOCATION', 'RESTAURANT#AMBIANCE', 'FOOD#PORTION', 'FOOD#TASTE', 'RESTAURANT#ATMOSPHERE', 'RESTAURANT#PRICE', 'RESTAURANT#STAFF']",restaurant#miscellaneous
+171,hopefully in 10 years they  ll have this figured out and it won  t suck so badly .,['battery life'],['LAPTOP#BATTERY LIFE'],laptop#general
+172,bought this last year on july .,"['price', 'performance']","['LAPTOP#PRICE', 'LAPTOP#PERFORMANCE']",laptop#general
+173,"it is glitchy , and barely usable .","['battery life', 'portability', 'price', 'quality', 'storage']","['LAPTOP#BATTERY LIFE', 'LAPTOP#PORTABILITY', 'LAPTOP#PRICE', 'LAPTOP#QUALITY', 'LAPTOP#STORAGE']",hardware#operation_performance
+174,they had it over a week and then shipped back .,['general'],['LAPTOP#GENERAL'],support#general
+175,i bought this for my daughter to use to take online classes while she  s overseas in europe for a year .,"['design', 'storage']","['LAPTOP#DESIGN', 'LAPTOP#STORAGE']",laptop#general
+176,regret buying it at times .,['general'],['LAPTOP#GENERAL'],laptop#general
+177,it just turned off and will not turn back on .,['performance'],['LAPTOP#PERFORMANCE'],laptop#quality
+178,"but i  m getting into photography now , and it  s terrible for loading , storing , and editing pictures .",['price'],['LAPTOP#PRICE'],laptop#operation_performance
+179,i have sent it in twice already and waiting for it to come back .,['general'],['LAPTOP#GENERAL'],laptop#general
+180,it has worked well except for an initial hiccup on turning it on .,"['battery life', 'display', 'performance', 'price']","['LAPTOP#BATTERY LIFE', 'LAPTOP#DISPLAY', 'LAPTOP#PERFORMANCE', 'LAPTOP#PRICE']",laptop#operation_performance
+181,everything was fine and i went out for an hour .,['performance'],['LAPTOP#PERFORMANCE'],laptop#general
+182,it is slow to do everything .,"['battery life', 'display']","['LAPTOP#BATTERY LIFE', 'LAPTOP#DISPLAY']",laptop#operation_performance
+183,here  s the kicker : it is doing a terrible job running dragon age .,['general'],['LAPTOP#GENERAL'],laptop#operation_performance
+184,very disappointed in how slow it seems .,"['performance', 'refresh rate']","['LAPTOP#PERFORMANCE', 'LAPTOP#REFRESH RATE']",laptop#operation_performance
+185,i have been using this for just 3 months .,['battery life'],['LAPTOP#BATTERY LIFE'],laptop#general
+186,lightweight .,"['portability', 'design', 'weight', 'battery life', 'price', 'storage']","['LAPTOP#PORTABILITY', 'LAPTOP#DESIGN', 'LAPTOP#WEIGHT', 'LAPTOP#BATTERY LIFE', 'LAPTOP#PRICE', 'LAPTOP#STORAGE']",laptop#design_features
+187,"it was brand new out of the box , i  ve never dropped it .","['battery life', 'design', 'performance', 'quality']","['LAPTOP#BATTERY LIFE', 'LAPTOP#DESIGN', 'LAPTOP#PERFORMANCE', 'LAPTOP#QUALITY']",laptop#general
+188,"after reading all the bad reviews , just sent it back for a refund .",['general'],['LAPTOP#GENERAL'],laptop#quality
+189,"6 ` ` screen is big enough to read with ease , yet the item itself is light enough to tote to meetings .","['display', 'portability']","['LAPTOP#DISPLAY', 'LAPTOP#PORTABILITY']",display#design_features
+190,it seems put together well .,['general'],['LAPTOP#GENERAL'],laptop#general
+191,"what they lack in size , they make up for in raw speed , durability , and energy efficiency .","['performance', 'battery life']","['LAPTOP#PERFORMANCE', 'LAPTOP#BATTERY LIFE']",laptop#design_features
+192,- it runs hot !,"['battery life', 'connectivity', 'display', 'performance', 'portability', 'price', 'quality']","['LAPTOP#BATTERY LIFE', 'LAPTOP#CONNECTIVITY', 'LAPTOP#DISPLAY', 'LAPTOP#PERFORMANCE', 'LAPTOP#PORTABILITY', 'LAPTOP#PRICE', 'LAPTOP#QUALITY']",laptop#quality
+193,"running grid benchmark , it got to a high 92 / 93 degrees c !","['connectivity', 'display', 'performance', 'portability', 'price', 'quality']","['LAPTOP#CONNECTIVITY', 'LAPTOP#DISPLAY', 'LAPTOP#PERFORMANCE', 'LAPTOP#PORTABILITY', 'LAPTOP#PRICE', 'LAPTOP#QUALITY']",laptop#quality
+194,i  ve been using it for at least 4 hours since last charged in that 23 % used up .,"['price', 'battery life']","['LAPTOP#PRICE', 'LAPTOP#BATTERY LIFE']",laptop#operation_performance
+195,"it  s not fancy , but it  s good value and fast and trouble - free .","['keyboard', 'performance', 'refresh rate', 'design']","['LAPTOP#KEYBOARD', 'LAPTOP#PERFORMANCE', 'LAPTOP#REFRESH RATE', 'LAPTOP#DESIGN']",laptop#design_features
+196,it  s a lot of good for a comparatively cheap price .,"['price', 'performance']","['LAPTOP#PRICE', 'LAPTOP#PERFORMANCE']",laptop#price
+197,"i would highly recommend this to anyone , but especially to someone wanting something that is affordable , easy to use and just a bit more than a tablet .","['price', 'portability', 'battery life', 'storage']","['LAPTOP#PRICE', 'LAPTOP#PORTABILITY', 'LAPTOP#BATTERY LIFE', 'LAPTOP#STORAGE']",laptop#price
+198,this thing is still fantastic for what it is .,"['battery life', 'design', 'display', 'performance', 'price', 'quality', 'storage']","['LAPTOP#BATTERY LIFE', 'LAPTOP#DESIGN', 'LAPTOP#DISPLAY', 'LAPTOP#PERFORMANCE', 'LAPTOP#PRICE', 'LAPTOP#QUALITY', 'LAPTOP#STORAGE']",laptop#general
+199,"works great right out of the box , as advertised .",['price'],['LAPTOP#PRICE'],laptop#operation_performance
+200,everything is perfect .,"['battery life', 'display']","['LAPTOP#BATTERY LIFE', 'LAPTOP#DISPLAY']",laptop#general
+201,was considering an apple product but i  m much happier with this !,['battery life'],['LAPTOP#BATTERY LIFE'],laptop#general
+202,this was purchased for my son to download his high school textbooks for use .,"['connectivity', 'display', 'performance', 'portability', 'price', 'quality']","['LAPTOP#CONNECTIVITY', 'LAPTOP#DISPLAY', 'LAPTOP#PERFORMANCE', 'LAPTOP#PORTABILITY', 'LAPTOP#PRICE', 'LAPTOP#QUALITY']",laptop#usability
+203,i bought this refurbished and haven  t experienced any issues .,['general'],['LAPTOP#GENERAL'],laptop#general
+204,"otherwise , it  s great .",['display'],['LAPTOP#DISPLAY'],laptop#general
+205,i like the size and features .,['general'],['LAPTOP#GENERAL'],laptop#design_features
+206,i am so glad i purchased this and would definitely purchase again .,"['performance', 'price']","['LAPTOP#PERFORMANCE', 'LAPTOP#PRICE']",laptop#general
+207,great for going on the internet .,['design'],['LAPTOP#DESIGN'],laptop#operation_performance
+208,it works well for her .,['battery life'],['LAPTOP#BATTERY LIFE'],laptop#operation_performance
+209,we ran world of tank blitz ( using a game controller ) and roblocks on the low rez settings and experienced great appearance and ability to play .,"['performance', 'quality', 'design', 'display']","['LAPTOP#PERFORMANCE', 'LAPTOP#QUALITY', 'LAPTOP#DESIGN', 'LAPTOP#DISPLAY']",laptop#operation_performance
+210,love it,['general'],['LAPTOP#GENERAL'],laptop#general
+211,easy to take with and do homework on the go too !,"['portability', 'battery life']","['LAPTOP#PORTABILITY', 'LAPTOP#BATTERY LIFE']",laptop#portability
+212,i would recommend it to anyone .,['battery life'],['LAPTOP#BATTERY LIFE'],laptop#general
+213,this is perfect .,['general'],['LAPTOP#GENERAL'],laptop#general
+214,"nice , i ordered this just for simple web browsing and personal use .",['battery life'],['LAPTOP#BATTERY LIFE'],laptop#general
+215,"light for its size , not much flex in the body .","['portability', 'performance', 'price']","['LAPTOP#PORTABILITY', 'LAPTOP#PERFORMANCE', 'LAPTOP#PRICE']",laptop#design_features
+216,about what i was expecting / hoping it to be .,['general'],['LAPTOP#GENERAL'],laptop#general
+217,it has been able to handle everything i  ve needed for my business .,['general'],['LAPTOP#GENERAL'],laptop#general
+218,"it is fast enough for what we do , and it has all the features we needed for less .","['performance', 'storage']","['LAPTOP#PERFORMANCE', 'LAPTOP#STORAGE']",laptop#operation_performance
+219,"light weight , good battery life , sharp screen .","['display', 'portability', 'performance']","['LAPTOP#DISPLAY', 'LAPTOP#PORTABILITY', 'LAPTOP#PERFORMANCE']",laptop#design_features
+220,he is very content with it and its features,['general'],['LAPTOP#GENERAL'],laptop#general
+221,would definitely buy this again if i needed to do so .,"['storage', 'performance']","['LAPTOP#STORAGE', 'LAPTOP#PERFORMANCE']",laptop#general
+222,"nice and thin , light , surprised it has a dvd player in it .","['design', 'portability']","['LAPTOP#DESIGN', 'LAPTOP#PORTABILITY']",laptop#design_features
+223,"she can stream music or videos , do her homework , and so on , so we are all pleased with our purchase .","['battery life', 'display', 'performance', 'portability', 'price', 'storage']","['LAPTOP#BATTERY LIFE', 'LAPTOP#DISPLAY', 'LAPTOP#PERFORMANCE', 'LAPTOP#PORTABILITY', 'LAPTOP#PRICE', 'LAPTOP#STORAGE']",laptop#general
+224,i bought this for college to do my homework and also pay my bills .,['battery life'],['LAPTOP#BATTERY LIFE'],laptop#general
+225,really like it .,"['performance', 'quality']","['LAPTOP#PERFORMANCE', 'LAPTOP#QUALITY']",laptop#general
+226,webpages load quickly .,"['connectivity', 'display', 'performance', 'portability', 'price', 'quality']","['LAPTOP#CONNECTIVITY', 'LAPTOP#DISPLAY', 'LAPTOP#PERFORMANCE', 'LAPTOP#PORTABILITY', 'LAPTOP#PRICE', 'LAPTOP#QUALITY']",software#operation_performance
+227,"for us , it was perfect .",['general'],['LAPTOP#GENERAL'],laptop#general
+228,i love how sleek and thin it is .,"['design', 'portability', 'keyboard', 'refresh rate']","['LAPTOP#DESIGN', 'LAPTOP#PORTABILITY', 'LAPTOP#KEYBOARD', 'LAPTOP#REFRESH RATE']",laptop#design_features
+229,easy to use .,['portability'],['LAPTOP#PORTABILITY'],laptop#usability
+230,it is perfect for everything i need it for .,['general'],['LAPTOP#GENERAL'],laptop#general
+231,provided just what i wanted at a resonable price .,"['battery life', 'price']","['LAPTOP#BATTERY LIFE', 'LAPTOP#PRICE']",laptop#price
+232,great price and great performance but terrible battery .,"['battery life', 'performance', 'quality']","['LAPTOP#BATTERY LIFE', 'LAPTOP#PERFORMANCE', 'LAPTOP#QUALITY']",laptop#price
+233,it is a little slow .,"['battery life', 'performance', 'portability', 'price', 'refresh rate', 'storage', 'quality']","['LAPTOP#BATTERY LIFE', 'LAPTOP#PERFORMANCE', 'LAPTOP#PORTABILITY', 'LAPTOP#PRICE', 'LAPTOP#REFRESH RATE', 'LAPTOP#STORAGE', 'LAPTOP#QUALITY']",laptop#operation_performance
+234,"after using the 3 : 2 aspect ratio , i think i prefer it to normal 16 : 9 , as far as chromebooks go .","['performance', 'battery life', 'design', 'display']","['LAPTOP#PERFORMANCE', 'LAPTOP#BATTERY LIFE', 'LAPTOP#DESIGN', 'LAPTOP#DISPLAY']",display#design_features
+235,"it was fine for a solid two days , from there on it has been nonstop , reset to factory settings .","['battery life', 'display', 'price']","['LAPTOP#BATTERY LIFE', 'LAPTOP#DISPLAY', 'LAPTOP#PRICE']",laptop#operation_performance
+236,"i get that this is meant to store everything in the cloud so it should be no big deal , but when your trying to get work done where there is no access to the internet ( since google docs works offline ) it is practically useless when it has to reset itself to factory settings just after turning it on .","['design', 'display', 'storage', 'battery life', 'connectivity', 'performance', 'price']","['LAPTOP#DESIGN', 'LAPTOP#DISPLAY', 'LAPTOP#STORAGE', 'LAPTOP#BATTERY LIFE', 'LAPTOP#CONNECTIVITY', 'LAPTOP#PERFORMANCE', 'LAPTOP#PRICE']",os#design_features
+237,"hard reboot , reset , refresh + power , esc + refresh + power , charging , letting it drain , nothing brought it back to life .","['storage', 'battery life', 'display']","['LAPTOP#STORAGE', 'LAPTOP#BATTERY LIFE', 'LAPTOP#DISPLAY']",laptop#usability
+238,i wouldn  t recommend this as a starting computer for children because they  d learn incorrect navigation and have to adapt later to standard laptops .,"['battery life', 'performance', 'display', 'price']","['LAPTOP#BATTERY LIFE', 'LAPTOP#PERFORMANCE', 'LAPTOP#DISPLAY', 'LAPTOP#PRICE']",laptop#operation_performance
+239,"look , dont buy it .",['general'],['LAPTOP#GENERAL'],laptop#general
+240,terrible quality and not really enjoyable to use apps on the playstore .,"['performance', 'battery life', 'connectivity', 'design', 'price', 'quality', 'storage']","['LAPTOP#PERFORMANCE', 'LAPTOP#BATTERY LIFE', 'LAPTOP#CONNECTIVITY', 'LAPTOP#DESIGN', 'LAPTOP#PRICE', 'LAPTOP#QUALITY', 'LAPTOP#STORAGE']",laptop#quality
+241,"then i got it home , worked with it for awhile , and realized just how easy it is to misfire unless you land dead nuts center in the middle of the key on your stroke .","['display', 'portability', 'price']","['LAPTOP#DISPLAY', 'LAPTOP#PORTABILITY', 'LAPTOP#PRICE']",keyboard#general
+242,"at $ 300 , this is a great purchase .",['general'],['LAPTOP#GENERAL'],laptop#price
+243,"which leads me to my next point , the omnipresent comments about ` ` this feels like a $ 1000 computer ! ` `","['performance', 'price', 'quality']","['LAPTOP#PERFORMANCE', 'LAPTOP#PRICE', 'LAPTOP#QUALITY']",laptop#price
+244,i love it !,"['performance', 'quality']","['LAPTOP#PERFORMANCE', 'LAPTOP#QUALITY']",laptop#general
+245,"overall , it performs well enough for my daily internet needs .","['performance', 'battery life', 'design', 'display', 'portability', 'price', 'storage']","['LAPTOP#PERFORMANCE', 'LAPTOP#BATTERY LIFE', 'LAPTOP#DESIGN', 'LAPTOP#DISPLAY', 'LAPTOP#PORTABILITY', 'LAPTOP#PRICE', 'LAPTOP#STORAGE']",laptop#operation_performance
+246,my only wish is that it were a little more quick / less laggy given it is a chromebook - but for the price point its a great buy .,"['performance', 'battery life', 'keyboard', 'portability', 'price', 'storage', 'display']","['LAPTOP#PERFORMANCE', 'LAPTOP#BATTERY LIFE', 'LAPTOP#KEYBOARD', 'LAPTOP#PORTABILITY', 'LAPTOP#PRICE', 'LAPTOP#STORAGE', 'LAPTOP#DISPLAY']",laptop#price
+247,"i was hesitant at first because of the price , but i have to say that this is honestly an amazing machine .","['display', 'performance', 'price', 'quality']","['LAPTOP#DISPLAY', 'LAPTOP#PERFORMANCE', 'LAPTOP#PRICE', 'LAPTOP#QUALITY']",laptop#price
+248,it does everything that i need and is surprisingly fast .,"['keyboard', 'performance', 'refresh rate']","['LAPTOP#KEYBOARD', 'LAPTOP#PERFORMANCE', 'LAPTOP#REFRESH RATE']",laptop#operation_performance
+249,i want to cry because this doesn  t support google play store !,['general'],['LAPTOP#GENERAL'],laptop#design_features
+250,this is a huge plus !,"['battery life', 'performance', 'price', 'storage']","['LAPTOP#BATTERY LIFE', 'LAPTOP#PERFORMANCE', 'LAPTOP#PRICE', 'LAPTOP#STORAGE']",laptop#portability
+251,"i couldn  t drag - and - drop items in it , but after i changed the behavior in settings , everything went well from there .",['display'],['LAPTOP#DISPLAY'],hardware#operation_performance
+252,it is pretty light if you are coming from any other laptop .,"['display', 'portability']","['LAPTOP#DISPLAY', 'LAPTOP#PORTABILITY']",laptop#portability
+253,no complaints here .,['general'],['LAPTOP#GENERAL'],battery#general
+254,this thing is fast and efficient .,"['keyboard', 'performance', 'refresh rate', 'connectivity', 'display', 'portability', 'price', 'quality']","['LAPTOP#KEYBOARD', 'LAPTOP#PERFORMANCE', 'LAPTOP#REFRESH RATE', 'LAPTOP#CONNECTIVITY', 'LAPTOP#DISPLAY', 'LAPTOP#PORTABILITY', 'LAPTOP#PRICE', 'LAPTOP#QUALITY']",laptop#operation_performance
+255,bought it for my grandson for college and he loves it .,['general'],['LAPTOP#GENERAL'],laptop#general
+256,i am in love with how light and speedy it is .,"['brightness', 'display', 'performance', 'portability', 'weight', 'design', 'keyboard', 'refresh rate']","['LAPTOP#BRIGHTNESS', 'LAPTOP#DISPLAY', 'LAPTOP#PERFORMANCE', 'LAPTOP#PORTABILITY', 'LAPTOP#WEIGHT', 'LAPTOP#DESIGN', 'LAPTOP#KEYBOARD', 'LAPTOP#REFRESH RATE']",laptop#design_features
+257,they put a lot of thought and work into making sure that the hardware and software work real well together .,"['design', 'battery life', 'performance', 'price', 'storage', 'display']","['LAPTOP#DESIGN', 'LAPTOP#BATTERY LIFE', 'LAPTOP#PERFORMANCE', 'LAPTOP#PRICE', 'LAPTOP#STORAGE', 'LAPTOP#DISPLAY']",company#general
+258,"it is thinner , and lighter .","['portability', 'performance']","['LAPTOP#PORTABILITY', 'LAPTOP#PERFORMANCE']",laptop#design_features
+259,the laptop arrived in excellent condition .,['portability'],['LAPTOP#PORTABILITY'],shipping#operation_performance
+260,it  s far away from meeting my expectations .,"['battery life', 'display']","['LAPTOP#BATTERY LIFE', 'LAPTOP#DISPLAY']",laptop#general
+261,i really like how it isn  t bulky .,"['portability', 'battery life', 'display']","['LAPTOP#PORTABILITY', 'LAPTOP#BATTERY LIFE', 'LAPTOP#DISPLAY']",laptop#design_features
+262,great price and customer service,"['battery life', 'design', 'display', 'performance', 'price', 'quality', 'storage']","['LAPTOP#BATTERY LIFE', 'LAPTOP#DESIGN', 'LAPTOP#DISPLAY', 'LAPTOP#PERFORMANCE', 'LAPTOP#PRICE', 'LAPTOP#QUALITY', 'LAPTOP#STORAGE']",laptop#price
+263,great price .,['general'],['LAPTOP#GENERAL'],laptop#price
+264,"it arrived in great condition , and it  s been working perfectly for me since i got it .","['battery life', 'design', 'display', 'performance', 'price', 'quality', 'storage']","['LAPTOP#BATTERY LIFE', 'LAPTOP#DESIGN', 'LAPTOP#DISPLAY', 'LAPTOP#PERFORMANCE', 'LAPTOP#PRICE', 'LAPTOP#QUALITY', 'LAPTOP#STORAGE']",laptop#operation_performance
+265,"took a week or so to get used to , but love it now .","['battery life', 'design', 'performance']","['LAPTOP#BATTERY LIFE', 'LAPTOP#DESIGN', 'LAPTOP#PERFORMANCE']",laptop#general
+266,"i mean , if you want a true tablet , buy a true tablet - - this did honestly keep me from investing in a kindle as i was planning to .","['design', 'price']","['LAPTOP#DESIGN', 'LAPTOP#PRICE']",laptop#design_features
+267,"i love that it is only as big as it needs to be to have a full - size keyboard ( not with a number pad , but full - sized keys ) .","['display', 'battery life', 'keyboard']","['LAPTOP#DISPLAY', 'LAPTOP#BATTERY LIFE', 'LAPTOP#KEYBOARD']",laptop#design_features
+268,update it as soon as you turn it on !,['performance'],['LAPTOP#PERFORMANCE'],software#usability
+269,maybe this thing does suck without an internet connection .,['general'],['LAPTOP#GENERAL'],laptop#connectivity
+270,it does make quite a loud click when you depress the button .,"['noise level', 'sound']","['LAPTOP#NOISE LEVEL', 'LAPTOP#SOUND']",keyboard#design_features
+271,i downloaded pandora and listened to all my stations at 3 / 4 volume and it sounded fine .,"['performance', 'noise level', 'price', 'quality', 'sound']","['LAPTOP#PERFORMANCE', 'LAPTOP#NOISE LEVEL', 'LAPTOP#PRICE', 'LAPTOP#QUALITY', 'LAPTOP#SOUND']",multimedia_devices#operation_performance
+272,"but currently i am happy with it , the battery is ok , and its very aesthetically pleasing .","['battery life', 'design', 'display', 'price']","['LAPTOP#BATTERY LIFE', 'LAPTOP#DESIGN', 'LAPTOP#DISPLAY', 'LAPTOP#PRICE']",laptop#general
+273,it  s not stated anywhere that  s it  s used .,['general'],['LAPTOP#GENERAL'],laptop#general
+274,"then one day , it stopped booting .",['battery life'],['LAPTOP#BATTERY LIFE'],os#operation_performance
+275,my daughter loves it and it will be a great tool to help her through nursing school .,"['performance', 'quality']","['LAPTOP#PERFORMANCE', 'LAPTOP#QUALITY']",laptop#general
+276,it is not worth it .,"['price', 'battery life', 'performance', 'storage']","['LAPTOP#PRICE', 'LAPTOP#BATTERY LIFE', 'LAPTOP#PERFORMANCE', 'LAPTOP#STORAGE']",laptop#general
+277,• volume is incredibly low .,"['performance', 'portability', 'price', 'quality', 'noise level', 'sound']","['LAPTOP#PERFORMANCE', 'LAPTOP#PORTABILITY', 'LAPTOP#PRICE', 'LAPTOP#QUALITY', 'LAPTOP#NOISE LEVEL', 'LAPTOP#SOUND']",multimedia_devices#operation_performance
+278,transfer speeds ( lan to nas ) were miserably slow ( 10 - 30mbps ) .,"['performance', 'refresh rate', 'portability', 'price', 'quality']","['LAPTOP#PERFORMANCE', 'LAPTOP#REFRESH RATE', 'LAPTOP#PORTABILITY', 'LAPTOP#PRICE', 'LAPTOP#QUALITY']",ports#operation_performance
+279,"it was perfect with no backlight bleed , no shimmery matte texture , no uneven backlight , no dead / stuck pixels .","['display', 'quality', 'performance']","['LAPTOP#DISPLAY', 'LAPTOP#QUALITY', 'LAPTOP#PERFORMANCE']",display#general
+280,things were fine until the unit stopped charging .,"['battery life', 'performance']","['LAPTOP#BATTERY LIFE', 'LAPTOP#PERFORMANCE']",laptop#operation_performance
+281,"second , and most annoying , it would not identify my printer in cloud print .","['storage', 'price']","['LAPTOP#STORAGE', 'LAPTOP#PRICE']",ports#operation_performance
+282,"not at all pleasant to use also , the screen quality is just so - so .",['display'],['LAPTOP#DISPLAY'],laptop#general
+283,the third one is ok but has a dead pixel .,['price'],['LAPTOP#PRICE'],laptop#general
+284,half the time it doesn  t want to turn on and just flashes .,"['brightness', 'display', 'portability', 'weight']","['LAPTOP#BRIGHTNESS', 'LAPTOP#DISPLAY', 'LAPTOP#PORTABILITY', 'LAPTOP#WEIGHT']",laptop#operation_performance
+285,it freezes constantly and needs to be shut off to start again .,"['performance', 'display']","['LAPTOP#PERFORMANCE', 'LAPTOP#DISPLAY']",laptop#operation_performance
+286,i tried returning the second one bu it does n  t give me the option to return it .,['general'],['LAPTOP#GENERAL'],support#general
+287,"it will break , even if it works at first .","['battery life', 'display', 'performance', 'price']","['LAPTOP#BATTERY LIFE', 'LAPTOP#DISPLAY', 'LAPTOP#PERFORMANCE', 'LAPTOP#PRICE']",laptop#quality
+288,it  s fast .,"['keyboard', 'performance', 'refresh rate', 'connectivity', 'display', 'portability', 'price', 'quality']","['LAPTOP#KEYBOARD', 'LAPTOP#PERFORMANCE', 'LAPTOP#REFRESH RATE', 'LAPTOP#CONNECTIVITY', 'LAPTOP#DISPLAY', 'LAPTOP#PORTABILITY', 'LAPTOP#PRICE', 'LAPTOP#QUALITY']",laptop#operation_performance
+289,"for the four days i used it , it worked pretty good .",['performance'],['LAPTOP#PERFORMANCE'],laptop#operation_performance
+290,i  ve had to do a factory reset on this piece of garbage 4 times and i  ve only owned it for 4 months .,['general'],['LAPTOP#GENERAL'],laptop#general
+291,when it is functioning it works great .,['general'],['LAPTOP#GENERAL'],laptop#operation_performance
+292,finding out you bought garbage for the steep price of $ 700 + .,"['connectivity', 'display', 'performance', 'portability', 'price', 'quality']","['LAPTOP#CONNECTIVITY', 'LAPTOP#DISPLAY', 'LAPTOP#PERFORMANCE', 'LAPTOP#PORTABILITY', 'LAPTOP#PRICE', 'LAPTOP#QUALITY']",laptop#general
+293,had it for a month and it  s riddled with problems .,"['battery life', 'display', 'price', 'quality']","['LAPTOP#BATTERY LIFE', 'LAPTOP#DISPLAY', 'LAPTOP#PRICE', 'LAPTOP#QUALITY']",laptop#general
+294,"the only weak point of the laptop is the hard drive it come with , but luckily this laptop is extendable - 2 ram slots and one m .","['battery life', 'performance', 'storage', 'display']","['LAPTOP#BATTERY LIFE', 'LAPTOP#PERFORMANCE', 'LAPTOP#STORAGE', 'LAPTOP#DISPLAY']",laptop#design_features
+295,haven  t had any issues yet so pretty glad i chose this .,['general'],['LAPTOP#GENERAL'],laptop#operation_performance
+296,so far it has been able to handle everything i  ve thrown at it .,['general'],['LAPTOP#GENERAL'],laptop#operation_performance
+297,"so , shortly after buying it i had to format it .","['battery life', 'display', 'portability']","['LAPTOP#BATTERY LIFE', 'LAPTOP#DISPLAY', 'LAPTOP#PORTABILITY']",laptop#operation_performance
+298,cheaply made plastic but performance is well worth the trade for a $ 500 laptop .,"['quality', 'design', 'price']","['LAPTOP#QUALITY', 'LAPTOP#DESIGN', 'LAPTOP#PRICE']",laptop#quality
+299,"i like how it  s so simple , without so much clutter and complexity .",['storage'],['LAPTOP#STORAGE'],laptop#design_features
+300,it  s decent .,"['performance', 'price']","['LAPTOP#PERFORMANCE', 'LAPTOP#PRICE']",laptop#general
+301,daughter opened it for christmas and it doesn  t stay on .,['performance'],['LAPTOP#PERFORMANCE'],laptop#general
+302,combine these items together and this item became very frustrating .,"['battery life', 'display']","['LAPTOP#BATTERY LIFE', 'LAPTOP#DISPLAY']",laptop#general
+303,as you can see from the reviews it worked out fine for most people .,['performance'],['LAPTOP#PERFORMANCE'],laptop#general
+304,good performance for the price and my intention as the support for my family was to have everyone on these with a spare to deal with ones that break down .,"['performance', 'battery life', 'portability', 'price', 'storage', 'quality']","['LAPTOP#PERFORMANCE', 'LAPTOP#BATTERY LIFE', 'LAPTOP#PORTABILITY', 'LAPTOP#PRICE', 'LAPTOP#STORAGE', 'LAPTOP#QUALITY']",laptop#operation_performance
+305,"won  t turn on , won  t charge , have to send it to tx to be repaired .",['battery life'],['LAPTOP#BATTERY LIFE'],laptop#operation_performance
+306,"otherwise , so far it is working well .",['battery life'],['LAPTOP#BATTERY LIFE'],laptop#operation_performance
+307,it doesn  t support a hardwire connection .,['general'],['LAPTOP#GENERAL'],laptop#connectivity
+308,i have installed no software on it yet it updates something every day and wants to reboot .,"['battery life', 'design']","['LAPTOP#BATTERY LIFE', 'LAPTOP#DESIGN']",laptop#operation_performance
+309,it just locked up again .,"['display', 'keyboard']","['LAPTOP#DISPLAY', 'LAPTOP#KEYBOARD']",laptop#operation_performance
+310,did i mention it sounds like a lawn mower ?,"['performance', 'noise level', 'quality', 'sound', 'battery life']","['LAPTOP#PERFORMANCE', 'LAPTOP#NOISE LEVEL', 'LAPTOP#QUALITY', 'LAPTOP#SOUND', 'LAPTOP#BATTERY LIFE']",hard_disc#operation_performance
+311,"in all , stay away .",['general'],['LAPTOP#GENERAL'],laptop#general
+312,i had to spend over $ 160 to return it .,['general'],['LAPTOP#GENERAL'],laptop#general
+313,"it just crashed , dead .","['display', 'keyboard']","['LAPTOP#DISPLAY', 'LAPTOP#KEYBOARD']",laptop#operation_performance
+314,don  t buy it .,['general'],['LAPTOP#GENERAL'],laptop#general
+315,"after a month of use , disk ( c : ) runs at 100 % all the time .","['battery life', 'display', 'price']","['LAPTOP#BATTERY LIFE', 'LAPTOP#DISPLAY', 'LAPTOP#PRICE']",hard_disc#operation_performance
+316,everything else is very good and i am satisfied,"['display', 'portability', 'price']","['LAPTOP#DISPLAY', 'LAPTOP#PORTABILITY', 'LAPTOP#PRICE']",laptop#general
+317,"this is first impression , 1st day using it","['battery life', 'display', 'performance', 'price']","['LAPTOP#BATTERY LIFE', 'LAPTOP#DISPLAY', 'LAPTOP#PERFORMANCE', 'LAPTOP#PRICE']",laptop#general
+318,"all and all , it  s a light weight , but very robust development stack , that also has the added convenience of cloud9  s collaboration features wherein multiple developers can be writing code in even the same file simultaneously .","['performance', 'design', 'portability', 'price', 'battery life']","['LAPTOP#PERFORMANCE', 'LAPTOP#DESIGN', 'LAPTOP#PORTABILITY', 'LAPTOP#PRICE', 'LAPTOP#BATTERY LIFE']",os#operation_performance
+319,"thus far , i  ve loaded a number of games , my password vault , several productivity apps , skype , spotify and some network scanning android apps and they  ve all worked very well .",['general'],['LAPTOP#GENERAL'],software#operation_performance
+320,it seems pretty fast .,"['keyboard', 'performance', 'refresh rate', 'connectivity', 'display', 'portability', 'price', 'quality']","['LAPTOP#KEYBOARD', 'LAPTOP#PERFORMANCE', 'LAPTOP#REFRESH RATE', 'LAPTOP#CONNECTIVITY', 'LAPTOP#DISPLAY', 'LAPTOP#PORTABILITY', 'LAPTOP#PRICE', 'LAPTOP#QUALITY']",laptop#operation_performance
+321,it  s light enough to carry pretty much every where .,"['display', 'portability']","['LAPTOP#DISPLAY', 'LAPTOP#PORTABILITY']",laptop#portability
+322,"it  s faster , the screen is much nicer , and it has twice the memory and four times the drive space .","['display', 'performance', 'design', 'price', 'quality']","['LAPTOP#DISPLAY', 'LAPTOP#PERFORMANCE', 'LAPTOP#DESIGN', 'LAPTOP#PRICE', 'LAPTOP#QUALITY']",laptop#operation_performance
+323,"it  s a real timesaver , honestly .","['design', 'battery life', 'performance', 'price', 'storage']","['LAPTOP#DESIGN', 'LAPTOP#BATTERY LIFE', 'LAPTOP#PERFORMANCE', 'LAPTOP#PRICE', 'LAPTOP#STORAGE']",display#usability
+324,at the end of the day i think it is worth the extra cost if you are looking for a premium product feel .,"['price', 'battery life', 'portability', 'storage', 'performance', 'quality']","['LAPTOP#PRICE', 'LAPTOP#BATTERY LIFE', 'LAPTOP#PORTABILITY', 'LAPTOP#STORAGE', 'LAPTOP#PERFORMANCE', 'LAPTOP#QUALITY']",laptop#general
+325,edit 2 : 8 months in and everything is working great .,['general'],['LAPTOP#GENERAL'],laptop#operation_performance
+326,"nevertheless , i did have my own nitpicking issues with it but for the $ 250 price tag it launched with , it was well worth it .","['battery life', 'price']","['LAPTOP#BATTERY LIFE', 'LAPTOP#PRICE']",laptop#price
+327,"it is very light , and it seems surprisingly sturdy .","['portability', 'quality']","['LAPTOP#PORTABILITY', 'LAPTOP#QUALITY']",laptop#design_features
+328,this is exactly what i wanted .,['general'],['LAPTOP#GENERAL'],laptop#general
+329,it  s super thin and super light .,"['portability', 'brightness', 'display', 'performance', 'weight', 'design', 'price', 'quality']","['LAPTOP#PORTABILITY', 'LAPTOP#BRIGHTNESS', 'LAPTOP#DISPLAY', 'LAPTOP#PERFORMANCE', 'LAPTOP#WEIGHT', 'LAPTOP#DESIGN', 'LAPTOP#PRICE', 'LAPTOP#QUALITY']",laptop#design_features
+330,"as a traveler , this fits in my backpack without all the added weight of a small 13 ` ` laptop .","['portability', 'display', 'battery life', 'price', 'storage', 'design', 'keyboard', 'performance']","['LAPTOP#PORTABILITY', 'LAPTOP#DISPLAY', 'LAPTOP#BATTERY LIFE', 'LAPTOP#PRICE', 'LAPTOP#STORAGE', 'LAPTOP#DESIGN', 'LAPTOP#KEYBOARD', 'LAPTOP#PERFORMANCE']",laptop#portability
+331,it is very light in weight but feels quite durable and strong .,"['performance', 'quality']","['LAPTOP#PERFORMANCE', 'LAPTOP#QUALITY']",laptop#design_features
+332,"but , it does work and is handy .",['general'],['LAPTOP#GENERAL'],laptop#operation_performance
+333,it  s very light and sitting on the couch typing this is comfortable .,"['keyboard', 'portability']","['LAPTOP#KEYBOARD', 'LAPTOP#PORTABILITY']",laptop#design_features
+334,its very portable and battery should last full day of normal usage .,"['battery life', 'portability', 'price']","['LAPTOP#BATTERY LIFE', 'LAPTOP#PORTABILITY', 'LAPTOP#PRICE']",laptop#portability
+335,"it  s perfect for school , surfing the web , and watching videos .",['design'],['LAPTOP#DESIGN'],laptop#general
+336,i  m in college right new studying information technology and it  s been able to do everything i  ve needed .,"['battery life', 'design', 'performance', 'price']","['LAPTOP#BATTERY LIFE', 'LAPTOP#DESIGN', 'LAPTOP#PERFORMANCE', 'LAPTOP#PRICE']",laptop#operation_performance
+337,it  s a bit pricey for a chromebook but worth it right now .,"['price', 'connectivity', 'display', 'performance', 'portability', 'quality', 'battery life']","['LAPTOP#PRICE', 'LAPTOP#CONNECTIVITY', 'LAPTOP#DISPLAY', 'LAPTOP#PERFORMANCE', 'LAPTOP#PORTABILITY', 'LAPTOP#QUALITY', 'LAPTOP#BATTERY LIFE']",laptop#price
+338,this has met and exceeded my expectations .,['battery life'],['LAPTOP#BATTERY LIFE'],laptop#general
+339,i would highly recommend this !,['general'],['LAPTOP#GENERAL'],laptop#general
+340,very good purchase .,['performance'],['LAPTOP#PERFORMANCE'],laptop#general
+341,"it is quick , battery lasts a long time and certainly does what i need it to do ( which is web surfing multiple pages at the same time while having a few ms documents open ) .","['battery life', 'performance']","['LAPTOP#BATTERY LIFE', 'LAPTOP#PERFORMANCE']",laptop#operation_performance
